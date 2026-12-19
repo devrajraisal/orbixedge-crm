@@ -5,6 +5,7 @@
 [![Live demo](https://img.shields.io/badge/Live%20demo-orbixedge--crm.vercel.app-40BAEE?style=for-the-badge&logo=vercel&logoColor=white)](https://orbixedge-crm.vercel.app)
 ![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61dafb)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white)
+[![CI](https://github.com/devrajraisal/orbixedge-crm/actions/workflows/ci.yml/badge.svg)](https://github.com/devrajraisal/orbixedge-crm/actions/workflows/ci.yml)
 
 </div>
 
