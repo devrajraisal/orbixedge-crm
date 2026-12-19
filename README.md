@@ -1,3 +1,13 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071126,100:40BAEE&height=180&section=header&text=Orbixedge%20CRM&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Customer%2C%20order%20and%20dues%20manager%20for%20small%20shops&descSize=17&descAlignY=60" alt="Orbixedge CRM banner" width="100%"/>
+
+[![Live demo](https://img.shields.io/badge/Live%20demo-orbixedge--crm.vercel.app-40BAEE?style=for-the-badge&logo=vercel&logoColor=white)](https://orbixedge-crm.vercel.app)
+![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61dafb)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white)
+
+</div>
+
 # Orbixedge CRM
 
 A customer & order manager for small retail businesses — customer book, orders
